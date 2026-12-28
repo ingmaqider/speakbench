@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Runtime output
+logs/
+sessions/
+*.log
+
+# Downloaded models, voice files and vendor binaries
+# Recreate these with ./download-checkpoints.sh and ./download-vendor.sh
+checkpoints/
+vendor/
+*.gguf
+*.safetensors
+*.whl
+*.tar.gz
+
+# Partial downloads, local secrets, OS noise
+*.part
+.env
+.env.*
+.DS_Store
